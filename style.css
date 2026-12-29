@@ -4,7 +4,7 @@
 :root {
     --accent: #ff8c00;          /* Naranja principal */
     --accent-light: #fffaf0;    /* Fondo crema suave */
-    --bg-body: #f0f2f5;         /* Gris claro fondo */
+    --bg-body: #ffffff;         /* Fondo blanco */
     --card-bg: #ffffff;         /* Blanco puro */
     --text-main: #333333;
     --text-muted: #666666;
@@ -27,7 +27,28 @@ body {
 
 /* 3. ENCABEZADO */
 .header-container { text-align: center; margin-bottom: 20px; }
-.logo-top { width: 70px; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1)); }
+.logo-badge {
+    position: relative;
+    z-index: 1;
+    width: 100px;
+    height: 100px;
+    margin: -30px auto -18px;
+    background: linear-gradient(to bottom, var(--card-bg) 50%, transparent 50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo-badge::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 50%;
+    box-sizing: border-box;
+    border: 8px solid var(--bg-body);
+    border-bottom: 0;
+    border-radius: 50px 50px 0 0;
+}
+.logo-top { display: block; width: 70px; transform: translateY(-10px); filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1)); }
 .titulo-principal { font-size: 20px; letter-spacing: 1px; color: #222; font-weight: 700; }
 
 /* 4. CONTENEDOR FORMULARIO */
@@ -37,7 +58,6 @@ body {
     max-width: 380px;
     padding: 30px;
     border-radius: 25px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
     min-height: 420px;
     display: flex;
     flex-direction: column;
@@ -251,6 +271,10 @@ p b { color: #444; font-size: 14px; }
 
 }
 
+#paso1 > button {
+    margin-top: 12px;
+}
+
 /* 12. PERSONALIZACIÓN SWEETALERT (ALERTA OVALADA) */
 
 /* Esto hace que la tarjeta de la alerta sea redondeada */
@@ -266,4 +290,13 @@ p b { color: #444; font-size: 14px; }
     text-transform: uppercase;
     letter-spacing: 1px;
     font-family: 'Poppins', sans-serif;
+}
+
+@media (max-height: 900px) {
+    body.pantalla-ventas {
+        box-sizing: border-box;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: 8px;
+    }
 }

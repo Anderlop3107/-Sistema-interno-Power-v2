@@ -15,7 +15,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes" />
 
-    <link rel="stylesheet" href="style.css?v=20261229-gradient">
+    <link rel="stylesheet" href="style.css?v=20261229-cantidad">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -24,25 +24,17 @@
 
 </head>
 
-<body>
-
-
-
-    <div class="header-container">
-
-        <img src="LogoPow.png" alt="Logo" class="logo-top">
-
-        <h1 class="titulo-principal">PEDIDOS - POWER</h1>
-
-    </div>
+<body class="pantalla-ventas">
 
 
 
     <div class="formulario">
 
-        <div id="paso1" class="paso activo">
+        <div class="logo-badge">
+            <img src="LogoPow.png" alt="Logo" class="logo-top">
+        </div>
 
-            <p><b>Nombre del Cliente:</b></p>
+        <div id="paso1" class="paso activo">
 
             <input type="text" id="nombre_cliente" placeholder="Escriba el nombre aquí...">
 
@@ -68,21 +60,21 @@
 
     <div class="grid-inputs">
 
-        <div>Power: <input type="number" id="C_Especial_Power" value="0" min="0" oninput="calcular()"></div>
+        <div>Power: <input type="number" id="C_Especial_Power" min="0" oninput="calcular()"></div>
 
-        <div>Rúbio: <input type="number" id="C_Rubio" value="0" min="0" oninput="calcular()"></div>
+        <div>Rúbio: <input type="number" id="C_Rubio" min="0" oninput="calcular()"></div>
 
-        <div>Pollo + Pepperoni: <input type="number" id="C_Especial_Pollo_Pepperoni" value="0" min="0" oninput="calcular()"></div>
+        <div>Pollo + Pepperoni: <input type="number" id="C_Especial_Pollo_Pepperoni" min="0" oninput="calcular()"></div>
 
-        <div>Carne + Mozzarella: <input type="number" id="C_Carne_Mozza" value="0" min="0" oninput="calcular()"></div>
+        <div>Carne + Mozzarella: <input type="number" id="C_Carne_Mozza" min="0" oninput="calcular()"></div>
 
-        <div>Pollo + Mozzarella: <input type="number" id="C_Pollo_Mozza" value="0" min="0" oninput="calcular()"></div>
+        <div>Pollo + Mozzarella: <input type="number" id="C_Pollo_Mozza" min="0" oninput="calcular()"></div>
 
-        <div>Carne: <input type="number" id="C_Carne" value="0" min="0" oninput="calcular()"></div>
+        <div>Carne: <input type="number" id="C_Carne" min="0" oninput="calcular()"></div>
 
-        <div>Mixto: <input type="number" id="C_Mixto" value="0" min="0" oninput="calcular()"></div>
+        <div>Mixto: <input type="number" id="C_Mixto" min="0" oninput="calcular()"></div>
 
-        <div>Pollo: <input type="number" id="C_Pollo" value="0" min="0" oninput="calcular()"></div>
+        <div>Pollo: <input type="number" id="C_Pollo" min="0" oninput="calcular()"></div>
 
     </div>
 
@@ -92,15 +84,15 @@
 
 <div id="grupo-combos" class="grupo-productos">
     <div class="grid-inputs">
-        <div>Combo P1: <input type="number" id="Combo_P1" value="0" min="0" oninput="calcular()"></div>
-        <div>Combo P2: <input type="number" id="Combo_P2" value="0" min="0" oninput="calcular()"></div>
-        <div>Combo P3: <input type="number" id="Combo_P3" value="0" min="0" oninput="calcular()"></div>
-        <div>Combo P4: <input type="number" id="Combo_P4" value="0" min="0" oninput="calcular()"></div>
-        <div>Combo P5: <input type="number" id="Combo_P5" value="0" min="0" oninput="calcular()"></div>
-        <div>Combo P6: <input type="number" id="Combo_P6" value="0" min="0" oninput="calcular()"></div>
-        <div>Combo P7: <input type="number" id="Combo_P7" value="0" min="0" oninput="calcular()"></div>
-        <div>Combo P8: <input type="number" id="Combo_P8" value="0" min="0" oninput="calcular()"></div>
-        <div>Combo P9: <input type="number" id="Combo_P9" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo P1: <input type="number" id="Combo_P1" min="0" oninput="calcular()"></div>
+        <div>Combo P2: <input type="number" id="Combo_P2" min="0" oninput="calcular()"></div>
+        <div>Combo P3: <input type="number" id="Combo_P3" min="0" oninput="calcular()"></div>
+        <div>Combo P4: <input type="number" id="Combo_P4" min="0" oninput="calcular()"></div>
+        <div>Combo P5: <input type="number" id="Combo_P5" min="0" oninput="calcular()"></div>
+        <div>Combo P6: <input type="number" id="Combo_P6" min="0" oninput="calcular()"></div>
+        <div>Combo P7: <input type="number" id="Combo_P7" min="0" oninput="calcular()"></div>
+        <div>Combo P8: <input type="number" id="Combo_P8" min="0" oninput="calcular()"></div>
+        <div>Combo P9: <input type="number" id="Combo_P9" min="0" oninput="calcular()"></div>
     </div>
 </div>
 
@@ -110,15 +102,15 @@
 
     <div class="grid-inputs">
 
-        <div>Mixto: <input type="number" id="Lomito_Mixto" value="0" min="0" oninput="calcular()"></div>
+        <div>Mixto: <input type="number" id="Lomito_Mixto" min="0" oninput="calcular()"></div>
 
-        <div>Carne: <input type="number" id="Lomito_Carne" value="0" min="0" oninput="calcular()"></div>
+        <div>Carne: <input type="number" id="Lomito_Carne" min="0" oninput="calcular()"></div>
 
-        <div>Combo Mixto: <input type="number" id="Combo_Lomito_Mixto" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo Mixto: <input type="number" id="Combo_Lomito_Mixto" min="0" oninput="calcular()"></div>
 
-        <div>Combo de Carne: <input type="number" id="Combo_Lomito_Carne" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo de Carne: <input type="number" id="Combo_Lomito_Carne" min="0" oninput="calcular()"></div>
 
-        <div style="grid-column: span 2;">Promo 2 Lomito Mixto: <input type="number" id="Promo_2_Lomito_Mixto" value="0" min="0" oninput="calcular()"></div>
+        <div style="grid-column: span 2;">Promo 2 Lomito Mixto: <input type="number" id="Promo_2_Lomito_Mixto" min="0" oninput="calcular()"></div>
 
     </div>
 
@@ -136,13 +128,13 @@
 
             <div class="grid-inputs">
 
-                <div>Papita: <input type="number" id="qty_papita" value="0" min="0" oninput="calcular()"></div>
+                <div>Papita: <input type="number" id="qty_papita" min="0" oninput="calcular()"></div>
 
-                <div>Gaseosa 1L: <input type="number" id="qty_gas1l" value="0" min="0" oninput="calcular()"></div>
+                <div>Gaseosa 1L: <input type="number" id="qty_gas1l" min="0" oninput="calcular()"></div>
 
-                <div>Gaseosa 250: <input type="number" id="qty_gas250" value="0" min="0" oninput="calcular()"></div>
+                <div>Gaseosa 250: <input type="number" id="qty_gas250" min="0" oninput="calcular()"></div>
 
-                <div>Salsa: <input type="number" id="qty_salsa" value="0" min="0" oninput="calcular()"></div>
+                <div>Salsa: <input type="number" id="qty_salsa" min="0" oninput="calcular()"></div>
 
             </div>
 
@@ -176,7 +168,7 @@
 
                 <p>Monto Delivery:</p>
 
-                <input type="number" id="monto_delivery" value="0" oninput="calcular()">
+                <input type="number" id="monto_delivery" oninput="calcular()">
 
             </div>
 
@@ -222,7 +214,7 @@
 
 
 
-    <script type="module" src="script.js"></script>
+    <script type="module" src="script.js?v=20261229-cantidad"></script>
 
 </body>
 

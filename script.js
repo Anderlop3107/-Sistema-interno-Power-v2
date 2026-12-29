@@ -86,6 +86,7 @@ const nombresProductos = {
     qty_gas250: "GAS250",
     qty_salsa: "SALSA"
 };
+
 window.mostrarGrupo = (grupoId) => {
     document.querySelectorAll('.grupo-productos').forEach(grupo => {
         grupo.style.display = grupo.id === `grupo-${grupoId}` ? 'block' : 'none';
