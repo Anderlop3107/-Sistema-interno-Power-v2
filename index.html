@@ -15,7 +15,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes" />
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261229-gradient">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -54,38 +54,54 @@
 
             <div class="categoria-selector">
 
-                <button type="button" id="btn-churra" onclick="mostrarGrupo('churrasquitos')" class="btn-cat">Churrasquitos</button>
+                <button type="button" id="btn-individual" onclick="mostrarGrupo('individual')" class="btn-cat">Individual</button>
 
-                <button type="button" id="btn-lomi" onclick="mostrarGrupo('lomitos')" class="btn-cat active">Lomitos</button>
+                <button type="button" id="btn-combos" onclick="mostrarGrupo('combos')" class="btn-cat active">Combos</button>
+
+                <button type="button" id="btn-lomitos" onclick="mostrarGrupo('lomitos')" class="btn-cat">Lomitos</button>
 
             </div>
 
 
 
-           <div id="grupo-churrasquitos" class="grupo-productos">
+           <div id="grupo-individual" class="grupo-productos" style="display: none;">
 
     <div class="grid-inputs">
 
         <div>Power: <input type="number" id="C_Especial_Power" value="0" min="0" oninput="calcular()"></div>
 
-        <div>Especial: <input type="number" id="C_Especial_Pollo_Pepperoni" value="0" min="0" oninput="calcular()"></div>
+        <div>Rúbio: <input type="number" id="C_Rubio" value="0" min="0" oninput="calcular()"></div>
 
-       
+        <div>Pollo + Pepperoni: <input type="number" id="C_Especial_Pollo_Pepperoni" value="0" min="0" oninput="calcular()"></div>
+
+        <div>Carne + Mozzarella: <input type="number" id="C_Carne_Mozza" value="0" min="0" oninput="calcular()"></div>
+
+        <div>Pollo + Mozzarella: <input type="number" id="C_Pollo_Mozza" value="0" min="0" oninput="calcular()"></div>
 
         <div>Carne: <input type="number" id="C_Carne" value="0" min="0" oninput="calcular()"></div>
 
-       
-
         <div>Mixto: <input type="number" id="C_Mixto" value="0" min="0" oninput="calcular()"></div>
-
-       
 
         <div>Pollo: <input type="number" id="C_Pollo" value="0" min="0" oninput="calcular()"></div>
 
-        <div style="grid-column: span 2;">Combo Power: <input type="number" id="C_Combo_Power" value="0" min="0" oninput="calcular()"></div>
-
     </div>
 
+</div>
+
+
+
+<div id="grupo-combos" class="grupo-productos">
+    <div class="grid-inputs">
+        <div>Combo P1: <input type="number" id="Combo_P1" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo P2: <input type="number" id="Combo_P2" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo P3: <input type="number" id="Combo_P3" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo P4: <input type="number" id="Combo_P4" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo P5: <input type="number" id="Combo_P5" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo P6: <input type="number" id="Combo_P6" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo P7: <input type="number" id="Combo_P7" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo P8: <input type="number" id="Combo_P8" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo P9: <input type="number" id="Combo_P9" value="0" min="0" oninput="calcular()"></div>
+    </div>
 </div>
 
 
@@ -94,15 +110,15 @@
 
     <div class="grid-inputs">
 
-        <div>Carne: <input type="number" id="Lomito_Carne" value="0" min="0" oninput="calcular()"></div>
-
         <div>Mixto: <input type="number" id="Lomito_Mixto" value="0" min="0" oninput="calcular()"></div>
 
-        <div>3 Quesos: <input type="number" id="Lomito_3_Quesos" value="0" min="0" oninput="calcular()"></div>
+        <div>Carne: <input type="number" id="Lomito_Carne" value="0" min="0" oninput="calcular()"></div>
 
-        <div>Especial Power: <input type="number" id="Lomito_Especial_Power" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo Mixto: <input type="number" id="Combo_Lomito_Mixto" value="0" min="0" oninput="calcular()"></div>
 
-        <div style="grid-column: span 2;">Combo Power: <input type="number" id="Combo_Lomito_Power" value="0" min="0" oninput="calcular()"></div>
+        <div>Combo de Carne: <input type="number" id="Combo_Lomito_Carne" value="0" min="0" oninput="calcular()"></div>
+
+        <div style="grid-column: span 2;">Promo 2 Lomito Mixto: <input type="number" id="Promo_2_Lomito_Mixto" value="0" min="0" oninput="calcular()"></div>
 
     </div>
 
@@ -207,34 +223,6 @@
 
 
     <script type="module" src="script.js"></script>
-
-    <script>
-
-        window.mostrarGrupo = function(grupoId) {
-
-            document.getElementById('grupo-churrasquitos').style.display = 'none';
-
-            document.getElementById('grupo-lomitos').style.display = 'none';
-
-            document.getElementById('grupo-' + grupoId).style.display = 'block';
-
-            document.getElementById('btn-churra').classList.remove('active');
-
-            document.getElementById('btn-lomi').classList.remove('active');
-
-            if(grupoId === 'churrasquitos') {
-
-                document.getElementById('btn-churra').classList.add('active');
-
-            } else {
-
-                document.getElementById('btn-lomi').classList.add('active');
-
-            }
-
-        }
-
-    </script>
 
 </body>
 

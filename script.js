@@ -24,18 +24,29 @@ sonidoNotificacion.volume = 1.0;
 const precios = {
     // Churrasquitos
     C_Especial_Power: 14000,
-    C_Especial_Pollo_Pepperoni: 12000,
-    C_Carne: 10000, // Corregido: antes C_
+    C_Rubio: 14000,
+    C_Especial_Pollo_Pepperoni: 13000,
+    C_Carne_Mozza: 12000,
+    C_Pollo_Mozza: 10000,
+    C_Carne: 10000,
     C_Mixto: 9000,
     C_Pollo: 8000,
-    C_Combo_Power: 20000,
+    Combo_P1: 20000,
+    Combo_P2: 25000,
+    Combo_P3: 25000,
+    Combo_P4: 27000,
+    Combo_P5: 30000,
+    Combo_P6: 22000,
+    Combo_P7: 27000,
+    Combo_P8: 30000,
+    Combo_P9: 30000,
     
     // Lomitos
-    Lomito_Carne: 27000,
-    Lomito_Mixto: 27000,
-    Lomito_3_Quesos: 33000, // Corregido para coincidir con id="Lomito_3_Quesos"
-    Lomito_Especial_Power: 40000,
-    Combo_Lomito_Power: 37000,
+    Lomito_Mixto: 28000,
+    Lomito_Carne: 32000,
+    Combo_Lomito_Mixto: 38000,
+    Combo_Lomito_Carne: 42000,
+    Promo_2_Lomito_Mixto: 50000,
     
     // Otros
     qty_papita: 10000,
@@ -46,18 +57,29 @@ const precios = {
 
 // Lo que verá el cocinero en su pantalla
 const nombresProductos = {
-    C_Especial_Power: "Chur. Power",
-    C_Especial_Pollo_Pepperoni: "Chur. Especial",
-    C_Carne: "Chur. Carne", // Corregido
-    C_Mixto: "Chur. Mixto",
-    C_Pollo: "Chur. Pollo",
-    C_Combo_Power: "Chur. Combo",
+    C_Especial_Power: "Power",
+    C_Rubio: "Rúbio",
+    C_Especial_Pollo_Pepperoni: "Pollo + Pepperoni",
+    C_Carne_Mozza: "Carne + Mozzarella",
+    C_Pollo_Mozza: "Pollo + Mozzarella",
+    C_Carne: "Carne",
+    C_Mixto: "Mixto",
+    C_Pollo: "Pollo",
+    Combo_P1: "Combo P1",
+    Combo_P2: "Combo P2",
+    Combo_P3: "Combo P3",
+    Combo_P4: "Combo P4",
+    Combo_P5: "Combo P5",
+    Combo_P6: "Combo P6",
+    Combo_P7: "Combo P7",
+    Combo_P8: "Combo P8",
+    Combo_P9: "Combo P9",
     
-    Lomito_Carne: "Lomito Carne",
     Lomito_Mixto: "Lomito Mixto",
-    Lomito_3_Quesos: "Lomito T. Queso", // Corregido
-    Lomito_Especial_Power: "Lomito E. Power",
-    Combo_Lomito_Power: "Lomito Combo",
+    Lomito_Carne: "Lomito Carne",
+    Combo_Lomito_Mixto: "Combo Mixto",
+    Combo_Lomito_Carne: "Combo de Carne",
+    Promo_2_Lomito_Mixto: "Promo 2 Lomito Mixto",
     
     qty_papita: "PAPITAS",
     qty_gas1l: "GAS1L",
@@ -65,18 +87,13 @@ const nombresProductos = {
     qty_salsa: "SALSA"
 };
 window.mostrarGrupo = (grupoId) => {
-    // 1. Ocultar todos los grupos
-    document.querySelectorAll('.grupo-productos').forEach(g => g.style.display = 'none');
-    
-    // 2. Mostrar el seleccionado
-    document.getElementById(`grupo-${grupoId}`).style.display = 'block';
-    
-    // 3. Cambiar estilo de botones
-    // Primero le quitamos el naranja a todos
-    document.querySelectorAll('.btn-cat').forEach(b => b.classList.add('active'));
-    
-    // Luego se lo ponemos SOLAMENTE al que tocamos
-    event.currentTarget.classList.remove('active');
+    document.querySelectorAll('.grupo-productos').forEach(grupo => {
+        grupo.style.display = grupo.id === `grupo-${grupoId}` ? 'block' : 'none';
+    });
+
+    document.querySelectorAll('.btn-cat').forEach(boton => {
+        boton.classList.toggle('active', boton.id === `btn-${grupoId}`);
+    });
 };
 // 4. MEJORA: NOTIFICACIÓN UNIFICADA (BARRITA + CUADRO VERDE)
 function mostrarNotificacionCompleta(nombreCliente) {

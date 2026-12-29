@@ -17,15 +17,35 @@ const database = getDatabase(app);
 const PRECIOS = {
     // Churrasquitos
     "ESPECIAL POWER": 14000,
+    "POWER": 14000,
+    "RÚBIO": 14000,
+    "POLLO + PEPPERONI": 13000,
+    "POLLO + PEPPER": 13000,
+    "CARNE + MOZZARELLA": 12000,
+    "CARNE + MOZZA": 12000,
+    "POLLO + MOZZARELLA": 10000,
+    "POLLO + MOZZA": 10000,
     "POLLO PEPPERONI": 12000,
     "CARNE": 10000,
     "MIXTO": 9000,
     "POLLO": 8000,
     "CHURRASQUITO COMBO": 20000,
+    "COMBO P1": 20000,
+    "COMBO P2": 25000,
+    "COMBO P3": 25000,
+    "COMBO P4": 27000,
+    "COMBO P5": 30000,
+    "COMBO P6": 22000,
+    "COMBO P7": 27000,
+    "COMBO P8": 30000,
+    "COMBO P9": 30000,
     
     // Lomitos
-    "LOMITO CARNE": 27000,
-    "LOMITO MIXTO": 27000,
+    "LOMITO CARNE": 32000,
+    "LOMITO MIXTO": 28000,
+    "COMBO MIXTO": 38000,
+    "COMBO DE CARNE": 42000,
+    "PROMO 2 LOMITO MIXTO": 50000,
     "3 QUESOS": 33000,
     "LOMITO ESPECIAL POWER": 40000,
     "COMBO LOMITO POWER": 37000,
@@ -139,8 +159,8 @@ window.cargarDashboard = async () => {
     calcProductos += (precioUnitario * cant);
     
     // Clasificación Robusta
-    const esChurrasquito = nom.startsWith("C.") || nom.startsWith("C ") || nom.includes("CHURRASQUITO") || nom.includes("CHUR.");
-    const esLomito = nom.includes("LOMITO");
+    const esChurrasquito = nom.startsWith("C.") || nom.startsWith("C ") || nom.includes("CHURRASQUITO") || nom.includes("CHUR.") || nom === "POWER" || nom === "RÚBIO" || nom.includes(" + PEPPER") || nom.includes(" + MOZZA");
+    const esLomito = nom.includes("LOMITO") || nom === "COMBO MIXTO" || nom === "COMBO DE CARNE";
     const esExtra = nom.includes("PAPA") || nom.includes("GAS") || nom.includes("SALSA") || nom.includes("GASEOSA") || nom.includes("PAPITA");
 
     if (esChurrasquito) {

@@ -223,17 +223,23 @@ p b { color: #444; font-size: 14px; }
 
     padding: 10px 5px;
 
+    background: #ffffff;
+
+    color: #ff6b00;
+
+    border: 1px solid #ff6b00;
+
 }
 
 
 
 .btn-cat.active {
 
-    background: var(--accent-light);
+    background: linear-gradient(135deg, #ff9d2f 0%, #ff6b00 100%);
 
-    border-color: var(--accent);
+    border: 1px solid #ff6b00;
 
-    color: var(--accent);
+    color: #ffffff;
 
 }
 
