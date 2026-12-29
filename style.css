@@ -48,7 +48,7 @@ body {
     border-bottom: 0;
     border-radius: 50px 50px 0 0;
 }
-.logo-top { display: block; width: 70px; transform: translateY(-10px); filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1)); }
+.logo-top { display: block; width: 80px; transform: translateY(-10px); filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1)); }
 .titulo-principal { font-size: 20px; letter-spacing: 1px; color: #222; font-weight: 700; }
 
 /* 4. CONTENEDOR FORMULARIO */
