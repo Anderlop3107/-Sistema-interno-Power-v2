@@ -164,6 +164,28 @@ onValue(historialRef, (snapshot) => {
 
 // 6. FUNCIONES GLOBALES DEL VENDEDOR
 window.cambiarPaso = (paso) => {
+    if (paso === 3) {
+        const nombre = document.getElementById('nombre_cliente')?.value.trim();
+        if (!nombre) {
+            Swal.fire({
+                title: "¿Ingresaste el nombre?",
+                icon: "question",
+                confirmButtonText: "Ir",
+                buttonsStyling: false,
+                customClass: {
+                    popup: "aviso-nombre-popup",
+                    title: "aviso-nombre-titulo",
+                    icon: "aviso-nombre-icono",
+                    confirmButton: "aviso-nombre-boton"
+                }
+            }).then(() => {
+                window.cambiarPaso(1);
+                document.getElementById('nombre_cliente')?.focus();
+            });
+            return;
+        }
+    }
+
     document.querySelectorAll('.paso').forEach(p => p.classList.remove('activo'));
     document.getElementById(`paso${paso}`).classList.add('activo');
 };

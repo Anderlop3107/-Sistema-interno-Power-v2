@@ -292,6 +292,48 @@ p b { color: #444; font-size: 14px; }
     font-family: 'Poppins', sans-serif;
 }
 
+.aviso-nombre-popup {
+    width: min(280px, calc(100vw - 48px)) !important;
+    padding: 12px 14px !important;
+    border-radius: 16px !important;
+}
+
+.aviso-nombre-titulo {
+    margin: 0 !important;
+    font-size: 13px !important;
+    white-space: nowrap;
+}
+
+.aviso-nombre-icono {
+    box-sizing: border-box !important;
+    width: 46px !important;
+    height: 46px !important;
+    margin: 8px auto !important;
+    border-width: 3px !important;
+    color: #ef4444 !important;
+    border-color: #ef4444 !important;
+}
+
+.aviso-nombre-icono .swal2-icon-content {
+    font-size: 24px !important;
+    line-height: 1 !important;
+}
+
+.aviso-nombre-popup .swal2-actions {
+    margin: 12px auto 0 !important;
+}
+
+.aviso-nombre-boton {
+    border: 0 !important;
+    border-radius: 50px !important;
+    padding: 7px 20px !important;
+    background: linear-gradient(135deg, #ff9d2f 0%, #ff6b00 100%) !important;
+    box-shadow: 0 5px 15px rgba(255, 107, 0, 0.2) !important;
+    color: #ffffff !important;
+    font-size: 14px !important;
+    font-weight: bold !important;
+}
+
 @media (max-height: 900px) {
     body.pantalla-ventas {
         box-sizing: border-box;
