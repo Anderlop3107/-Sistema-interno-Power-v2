@@ -46,9 +46,9 @@
 
             <div class="categoria-selector">
 
-                <button type="button" id="btn-individual" onclick="mostrarGrupo('individual')" class="btn-cat">Individual</button>
+                <button type="button" id="btn-individual" onclick="mostrarGrupo('individual')" class="btn-cat active">Individual</button>
 
-                <button type="button" id="btn-combos" onclick="mostrarGrupo('combos')" class="btn-cat active">Combos</button>
+                <button type="button" id="btn-combos" onclick="mostrarGrupo('combos')" class="btn-cat">Combos</button>
 
                 <button type="button" id="btn-lomitos" onclick="mostrarGrupo('lomitos')" class="btn-cat">Lomitos</button>
 
@@ -56,7 +56,7 @@
 
 
 
-           <div id="grupo-individual" class="grupo-productos" style="display: none;">
+           <div id="grupo-individual" class="grupo-productos">
 
     <div class="grid-inputs">
 
@@ -82,7 +82,7 @@
 
 
 
-<div id="grupo-combos" class="grupo-productos">
+<div id="grupo-combos" class="grupo-productos" style="display: none;">
     <div class="grid-inputs">
         <div>Combo P1: <input type="number" id="Combo_P1" min="0" oninput="calcular()"></div>
         <div>Combo P2: <input type="number" id="Combo_P2" min="0" oninput="calcular()"></div>
