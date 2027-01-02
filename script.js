@@ -269,17 +269,16 @@ window.enviarAlCocinero = () => {
     set(nuevoPedidoRef, pedido)
         .then(() => {
             Swal.fire({
-                title: '¡Pedido Enviado!',
-                text: 'El pedido se ha enviado correctamente.',
+                title: '¡A la cocina!',
                 icon: 'success',
-                confirmButtonText: 'Aceptar',
-                confirmButtonColor: '#ff8c00',
-                // AGREGAMOS ESTO PARA LAS ESQUINAS OVALADAS:
+                draggable: true,
+                timer: 3000,
+                showConfirmButton: false,
                 customClass: {
-                    popup: 'esquinas-ovaladas',
-                    confirmButton: 'boton-ovalado'
+                    popup: 'aviso-nombre-popup',
+                    title: 'aviso-nombre-titulo'
                 }
-            }).then((res) => {
+            }).then(() => {
                 location.reload();
             });
         })
